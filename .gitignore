@@ -1,0 +1,8 @@
+build/bin
+node_modules
+frontend/dist
+tasks
+runtime/*
+tmp/*
+bin/*
+main_cli.go
